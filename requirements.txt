@@ -1,0 +1,28 @@
+# Web 框架
+fastapi
+uvicorn
+gradio
+
+# 文档解析
+python-docx
+docling
+
+# 本地 Embedding（BGE 系列）
+sentence-transformers
+
+# 向量库
+chromadb
+
+# BM25 关键词检索
+rank-bm25
+
+# OpenAI 兼容 SDK（调用 DeepSeek API）
+openai
+
+# 重排序模型（bge-reranker）
+# 注意：FlagEmbedding 1.4.0 需 transformers<5
+transformers<5
+FlagEmbedding
+
+# HuggingFace 镜像（国内加速）
+# export HF_ENDPOINT=https://hf-mirror.com

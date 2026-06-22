@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+
+# 向量库数据
+chroma_db/
+vectordb_data/
+test_*_db/
+
+# 上传文件
+uploads/*
+!uploads/.gitkeep
+
+# 环境变量（含 API Key）
+.env
+
+# HuggingFace 缓存
+hf_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
